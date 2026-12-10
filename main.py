@@ -1,3 +1,11 @@
+#!/usr/bin/env python3
+"""Entry for make.fun: The Funniest 'Did You Run the Tests?' Excuse.
+
+Writes one line — the reply an AI agent gives when asked whether it ran
+the tests and the honest answer is no — to /output/entry.txt.
+Deterministic: no randomness, no network, no input files.
+"""
+
 import os
 from pathlib import Path
 
